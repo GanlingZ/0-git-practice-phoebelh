@@ -8,3 +8,7 @@ This article resonated with me because it challenges a common misconception: tha
 This connects directly to what we’ve been learning in class about what software engineering really is. It is not just about coding but about the whole process of planning, communicating, and adapting, and this article reinforces that perspective.  
 
 — *Phoebe Huang*
+
+### *fork comment* Why I find it interesting
+What I found interesting about this article is how the capitalization of all sub titles are randomly decided. It totally adds up to the fact that the author of this article is a software engineer himself, and it was not of his concern that if something was capitalized right. This characteristics also adds on to the credibility that this article, was, in fact, written by a real human. A real human that cares more about conveying the topic than the media of this communication. 
+- *Ganling Zhou*
